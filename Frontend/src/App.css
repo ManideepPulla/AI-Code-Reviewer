@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@theme {
+  --color-primary: #2563eb;
+  --color-secondary: #73C2FB;
+  --color-background: #0F0E0E;
+  --color-text: #333333;
+  --color-buttons: #182633;
+  --color-code-bg: #181818;
+}
+@layer base {
+  html, body, #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+  }
+}
